@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products-SmartRetail</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <img src="logo.png" alt="SmartRetail Logo" class="logo" />
+        <h1>SmartRetail</h1>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="cart.html" class="nav-link">Cart</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <button id="logoutBtn" style="display: none">Logout</button>
+        </ul>
+      </nav>
+      <div class="auth-buttons">
+        <a href="login.html" id="loginBtn">Login/Signup</a>
+        <button id="logoutBtn" onclick="logout()">Logout</button>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </header>
+<section class="product-controls">
+  <!-- SEARCH -->
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search products..."
+  />
+
+  <!-- CATEGORY FILTER WITH IMAGES -->
+  <div class="category-filter">
+
+    <div class="filter-card" onclick="filterCategory('fruits')">
+      <img src="fruits.jpg" alt="Fruits">
+      <span>Fruits</span>
+    </div>
+
+    <div class="filter-card" onclick="filterCategory('vegetables')">
+      <img src="vegetables.jpg" alt="Vegetables">
+      <span>Vegetables</span>
+    </div>
+
+    <div class="filter-card" onclick="filterCategory('spices')">
+      <img src="spices.jpg" alt="Spices">
+      <span>Spices</span>
+    </div>
+
+    <div class="filter-card" onclick="filterCategory('millets')">
+      <img src="millets.jpg" alt="Millets">
+      <span>Millets</span>
+    </div>
+  </div>
+</section>
+
+    <section class="products">
+  <h2>All Categories</h2>
+
+  <div class="product-grid" id="productGrid">
+    <div class="product-card">
+      <img src="fruits.jpg" alt="Fruits">
+      <h3>Fruits</h3>
+      <p>Track fruit inventory and manage orders efficiently.</p>
+      <p class="price">₹100 /kg</p>
+      <button onclick="addToCart('Fruits', 100, 'fruits.jpg')">
+    Add to Cart
+  </button>
+    </div>
+
+    <div class="product-card">
+      <img src="vegetables.jpg" alt="Vegetables">
+      <h3>Vegetables</h3>
+      <p class="price">₹80 /kg</p>
+      <p>Track vegetable inventory and manage orders efficiently.</p>
+      <button onclick="addToCart('Vegetables', 40, 'vegetables.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="spices.jpg" alt="Spices">
+      <h3>Spices</h3>
+      <p class="price">₹120 /kg</p>
+      <p>Manage spice inventory and track orders efficiently.</p>
+      <button onclick="addToCart('Spices', 180, 'spices.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="millets.jpg" alt="Millets">
+      <h3>Millets</h3>
+      <p class="price">₹90 /kg</p>
+      <p>Track millet inventory and manage orders efficiently.</p>
+      <button onclick="addToCart('Millets', 90, 'millets.jpg')">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- STORE INFO -->
+        <div class="footer-section">
+          <h3>SmartRetail</h3>
+          <p>123 Green Market Road</p>
+          <p>Hyderabad, Telangana, India</p>
+          <p>Email: smartretail@gmail.com</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+
+      <div class="footer-bottom">
+        <p>© 2026 SmartRetail. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+  <script src="products.js"></script>
+</html>

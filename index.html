@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartRetail–Retail Store Management</title>
+    <link rel="stylesheet" href="style.css" />
+
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <img src="logo.png" alt="SmartRetail Logo" class="logo" />
+        <h1>SmartRetail</h1>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="cart.html" class="nav-link">Cart</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="checkout.html" class="nav-link">Checkout</a></li>
+          <button id="logoutBtn" style="display: none">Logout</button>
+        </ul>
+      </nav>
+      <div class="auth-buttons">
+        <a href="login.html" id="loginBtn">Login/Signup</a>
+        <button id="logoutBtn" onclick="logout()">Logout</button>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <section id="home" class="hero">
+      <h2>Welcome to SmartRetail</h2>
+      <p>Fresh groceries at affordable prices</p>
+      <a href="products.html" class="btn">Shop Now</a>
+    </section>
+
+<section class="categories">
+  <h2>Shop by Category</h2>
+
+  <div class="category-grid">
+    <div class="card category-card">
+      <img src="fruits.jpg" alt="Fruits">
+      <h3>Fruits</h3>
+    </div>
+
+    <div class="card category-card">
+      <img src="vegetables.jpg" alt="Vegetables">
+      <h3>Vegetables</h3>
+    </div>
+
+    <div class="card category-card">
+      <img src="spices.jpg" alt="Spices">
+      <h3>Spices</h3>
+    </div>
+
+    <div class="card category-card">
+      <img src="millets.jpg" alt="Millets">
+      <h3>Millets</h3>
+    </div>
+  </div>
+</section>
+
+<section class="offers">
+  <h2>Today’s Offers</h2>
+  <div class="offer-grid">
+    <div class="card offer-card">
+      <img src="fruitsoffer.jpg" alt="Fresh Fruits Offer">
+      <h3>Fresh Fruits</h3>
+      <p>20% OFF on all fruits</p>
+    </div>
+
+    <div class="card offer-card">
+      <img src="vegetables.jpg" alt="Vegetables Offer">
+      <h3>Vegetables</h3>
+      <p>Buy 1 Get 1 Free</p>
+    </div>
+
+    <div class="card offer-card">
+      <img src="spicecombo.jpg" alt="Spices Combo Offer">
+      <h3>Spices Combo</h3>
+      <p>Flat 15% OFF</p>
+    </div>
+  </div>
+</section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <label for="name">Enter your Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- STORE INFO -->
+        <div class="footer-section">
+          <h3>SmartRetail</h3>
+          <p>212 Green Market Road</p>
+          <p>Cuddapah, Andhra Pradesh, India</p>
+          <p>Email: smartretail@gmail.com</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 SmartRetail. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>
